@@ -10,8 +10,8 @@ import { CommonModule } from '@angular/common';
 })
 export class FeaturesComponent {
   features = [
-    { titulo: 'Rápido', descricao: 'Performance otimizada' },
-    { titulo: 'Seguro', descricao: 'Segurança em primeiro lugar' },
-    { titulo: 'Fácil', descricao: 'Simples de usar e entender' }
+    { titulo: 'Vencido', descricao: 'Compromisso vencido' },
+    { titulo: 'Em andamento', descricao: 'Compromisso em andamento' },
+    { titulo: 'A vencer', descricao: 'Compromisso a vencer' }
   ];
 }
