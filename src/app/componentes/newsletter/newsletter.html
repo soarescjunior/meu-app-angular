@@ -1,0 +1,15 @@
+<section class="newsletter">
+  <div class="container">
+    <h2>Inscreva-se na Newsletter</h2>
+    <form (ngSubmit)="enviar()">
+      <input 
+        type="email" 
+        [(ngModel)]="email" 
+        name="email"
+        placeholder="seu@email.com" 
+        required
+      />
+      <button type="submit">Inscrever</button>
+    </form>
+  </div>
+</section>
